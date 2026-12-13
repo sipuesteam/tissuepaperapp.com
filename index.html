@@ -10,6 +10,7 @@
 <link rel="canonical" href="https://tissuepaperapp.com/">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="author" content="Cristian Vergara">
 <meta property="og:title" content="TissuePaper App — Find, Compare & Cost Tissue Paper Per Sheet | tissuepaperapp.com">
 <meta property="og:description" content="Independent tissue paper app: toilet paper, paper towels, napkins, facial tissue and commercial cases. Searchable finder, compare tray, true-cost calculators, guides. Installable, offline, no tracking.">
 <meta property="og:type" content="website">
@@ -17,16 +18,34 @@
 <meta property="og:locale" content="en_US">
 <meta property="og:url" content="https://tissuepaperapp.com/">
 <meta property="og:image" content="https://tissuepaperapp.com/assets/og.svg">
+<meta property="og:image:type" content="image/svg+xml">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="TissuePaper App — original illustration of a tissue roll. Find it, compare it, cost it per sheet.">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#0f766e">
-<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<meta name="twitter:title" content="TissuePaper App — Find, Compare & Cost Tissue Paper Per Sheet | tissuepaperapp.com">
+<meta name="twitter:description" content="Independent tissue paper app: toilet paper, paper towels, napkins, facial tissue and commercial cases. Searchable finder, compare tray, true-cost calculators, guides. Installable, offline, no tracking.">
+<meta name="twitter:image" content="https://tissuepaperapp.com/assets/og.svg">
+<meta name="twitter:image:alt" content="TissuePaper App — find it, compare it, cost it per sheet.">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#0b6e63">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0d141b">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="TissuePaper">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="stylesheet" href="styles.css">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
-{"@type":"WebSite","name":"TissuePaper App","url":"https://tissuepaperapp.com/","publisher":{"@type":"Person","name":"Cristian Vergara"}},
-{"@type":"WebApplication","name":"TissuePaper App","url":"https://tissuepaperapp.com/","applicationCategory":"ShoppingApplication","operatingSystem":"Web, iOS, Android","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}},
+{"@type":"WebSite","name":"TissuePaper App","url":"https://tissuepaperapp.com/","inLanguage":"en-US","publisher":{"@type":"Person","name":"Cristian Vergara"}},
+{"@type":"WebPage","name":"TissuePaper App — Find, Compare & Cost Tissue Paper Per Sheet | tissuepaperapp.com","url":"https://tissuepaperapp.com/","isPartOf":{"@type":"WebSite","name":"TissuePaper App","url":"https://tissuepaperapp.com/"},"about":["toilet paper","paper towels","napkins","facial tissue","commercial tissue"]},
+{"@type":"WebApplication","name":"TissuePaper App","url":"https://tissuepaperapp.com/","applicationCategory":"ShoppingApplication","operatingSystem":"Web, iOS, Android","browserRequirements":"Requires JavaScript for finder and calculators","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"Cristian Vergara"},"featureList":["Product finder","Compare up to 3 products","Cost-per-sheet calculators","Household reorder estimate","Commercial case calculator","Offline installable PWA"]},
+{"@type":"ItemList","name":"Tissue paper categories","itemListElement":[
+{"@type":"ListItem","position":1,"name":"Toilet paper"},{"@type":"ListItem","position":2,"name":"Paper towels"},
+{"@type":"ListItem","position":3,"name":"Napkins"},{"@type":"ListItem","position":4,"name":"Facial tissue"},
+{"@type":"ListItem","position":5,"name":"Commercial / bulk"}]},
 {"@type":"FAQPage","mainEntity":[
 {"@type":"Question","name":"Is TissuePaper App affiliated with the brands listed?","acceptedAnswer":{"@type":"Answer","text":"No. TissuePaper App is independent and not affiliated with, endorsed by, or sponsored by any brand, retailer, or manufacturer named on this site. Brand names are used only to identify products."}},
 {"@type":"Question","name":"Are the prices shown live?","acceptedAnswer":{"@type":"Answer","text":"No. Prices are a research snapshot supplied Dec 2026, shown as estimates. Verify price, pack size, and availability at the retailer before buying."}},
@@ -38,39 +57,62 @@
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header><div class="bar">
-<a class="logo" href="./"><svg width="34" height="34" viewBox="0 0 512 512" aria-hidden="true"><rect width="512" height="512" rx="96" fill="#0f766e"/><circle cx="216" cy="216" r="118" fill="#fff"/><circle cx="216" cy="216" r="46" fill="#0f766e"/><path d="M334 216h84v190c0 18-26 18-42 6s-26-12-42 0V216z" fill="#e7f4f1"/></svg>TissuePaper App</a>
+<a class="logo" href="./"><img src="assets/icon.svg" width="36" height="36" alt="">TissuePaper App</a>
 <nav aria-label="Main">
-<a href="#finder">Finder</a><a href="#calculators">Calculators</a><a href="#quiz">Quiz</a><a href="#guides">Guides</a><a href="#market">Market</a><a href="#list">My list</a><a href="#install">Install</a><a href="#vendors">Vendors</a>
+<a href="#finder">Finder</a><a href="#compare-section">Compare</a><a href="#calculators">Calculators</a><a href="#quiz">Quiz</a><a href="#guides">Guides</a><a href="#market">Market</a><a href="#list">My list</a><a href="#install" class="keep">Install</a><a href="#vendors">Vendors</a>
 <button id="theme-toggle" type="button" aria-label="Toggle dark mode">Dark / light</button>
 </nav></div></header>
 <main id="main">
-<section class="hero">
+<section class="hero" aria-labelledby="hero-h">
 <div>
-<p class="muted">tissuepaperapp.com · Independent · Installable web app</p>
-<h1>Tissue paper, costed per sheet — not per marketing roll.</h1>
+<p class="kicker">tissuepaperapp.com · Independent · Installable web app</p>
+<h1 id="hero-h">Tissue paper, costed per sheet — not per marketing roll.</h1>
 <p>Toilet paper, paper towels, napkins, facial tissue and commercial cases — searchable, comparable, and costed <strong>per sheet</strong>, not per marketing roll. Works offline once installed. No account, no tracking.</p>
+<div class="stats" aria-label="At a glance">
+<div class="stat"><b>25</b><span>products in the finder</span></div>
+<div class="stat"><b>5</b><span>categories, home to commercial</span></div>
+<div class="stat"><b>3</b><span>products side-by-side in compare</span></div>
+<div class="stat"><b>$0</b><span>free install, works offline</span></div>
+</div>
 <p class="row"><a class="btn primary" href="#finder">Find a product</a><a class="btn" href="#calculators">True-cost calculator</a><button id="install-btn" class="primary" type="button" hidden>Install app</button></p>
 <p class="snap">All prices and sales figures: research snapshot supplied Dec 2026 — estimates, verify at retailer before buying. Retailer links are plain Amazon search links with no affiliate tag; we earn nothing from them.</p>
 </div>
-<svg class="hero-art" viewBox="0 0 520 420" role="img" aria-label="Original illustration of a tissue roll with a trailing sheet">
-<g id="backdrop"><rect x="10" y="10" width="500" height="400" rx="36" fill="#e7f4f1"/></g>
-<g class="roll" id="hero-roll"><circle cx="210" cy="190" r="125" fill="#fff" stroke="#0f766e" stroke-width="8"/><circle cx="210" cy="190" r="48" fill="#0f766e"/><path d="M335 190h95v180c0 20-30 20-48 7s-29-13-47 0V190z" fill="#fff" stroke="#0f766e" stroke-width="8"/><path d="M135 120a125 125 0 0 1 95-55" fill="none" stroke="#99d5cc" stroke-width="18" stroke-linecap="round"/></g>
-<g id="hero-sheet-lines" stroke="#c2410c" stroke-width="7" stroke-linecap="round"><path d="M355 240h55M355 285h55M355 330h40"/></g>
+<svg class="hero-art" viewBox="0 0 560 440" role="img" aria-label="Original illustration of layered tissue rolls with a trailing sheet and sparkles" width="560" height="440">
+<defs>
+<linearGradient id="hero-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#dff2ec"/><stop offset=".55" stop-color="#eef7f0"/><stop offset="1" stop-color="#fdf0d2"/></linearGradient>
+<radialGradient id="hero-glow" cx=".8" cy=".12" r=".75"><stop offset="0" stop-color="#ffffff" stop-opacity=".9"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
+</defs>
+<rect x="8" y="8" width="544" height="424" rx="38" fill="url(#hero-bg)"/>
+<rect x="8" y="8" width="544" height="424" rx="38" fill="url(#hero-glow)"/>
+<circle cx="478" cy="66" r="86" fill="#ffffff" opacity=".4"/><circle cx="70" cy="386" r="96" fill="#ffffff" opacity=".32"/>
+<g opacity=".55"><circle cx="452" cy="300" r="72" fill="#fff" stroke="#0b6e63" stroke-width="6"/><circle cx="452" cy="300" r="27" fill="#0b6e63"/></g>
+<g class="roll">
+<circle cx="218" cy="198" r="128" fill="#fff" stroke="#0b6e63" stroke-width="8"/>
+<circle cx="218" cy="198" r="102" fill="none" stroke="#dff2ec" stroke-width="10"/>
+<circle cx="218" cy="198" r="49" fill="#0b6e63"/><circle cx="218" cy="198" r="30" fill="#084f47"/>
+<path d="M346 198h96v184c0 20-30 20-48 7s-30-13-48 0V198z" fill="#fff" stroke="#0b6e63" stroke-width="8"/>
+<path d="M140 124a128 128 0 0 1 98-56" fill="none" stroke="#99d5cc" stroke-width="18" stroke-linecap="round"/>
+<g stroke="#b23c08" stroke-width="7" stroke-linecap="round"><path d="M366 248h56M366 294h56M366 340h40"/></g>
+</g>
+<g><circle cx="108" cy="330" r="46" fill="#fff" stroke="#0b6e63" stroke-width="6"/><circle cx="108" cy="330" r="18" fill="#0b6e63"/></g>
+<path class="spark" d="M486 128l7 20 20 7-20 7-7 20-7-20-20-7 20-7z" fill="#b23c08"/>
+<path class="spark s2" d="M96 84l5 15 15 5-15 5-5 15-5-15-15-5 15-5z" fill="#0b6e63"/>
+<path class="spark s3" d="M420 392l5 14 14 5-14 5-5 14-5-14-14-5 14-5z" fill="#8a5a00"/>
+<path d="M60 404h440" stroke="#0b6e63" stroke-width="6" stroke-linecap="round" stroke-dasharray="2 16" opacity=".5"/>
 </svg>
 </section>
-
-<section aria-labelledby="cats-h"><h2 id="cats-h">Categories</h2>
+<section class="reveal" aria-labelledby="cats-h"><h2 id="cats-h">Categories</h2>
 <div class="grid three">
-<article class="card"><h3>Toilet paper</h3><p>2-ply mainstream, 3-ply premium, bamboo eco lines. Judge by sheets and cost per 100.</p><a class="btn" href="#finder" data-cat-jump="toilet">Browse toilet paper</a></article>
-<article class="card"><h3>Paper towels</h3><p>Choose-a-sheet kitchen rolls; double / mega / family roll labels decoded in the guides.</p><a class="btn" href="#finder" data-cat-jump="towels">Browse paper towels</a></article>
-<article class="card"><h3>Napkins</h3><p>Everyday value packs vs. cocktail and party segments where design, not sheets, drives price.</p><a class="btn" href="#finder" data-cat-jump="napkins">Browse napkins</a></article>
-<article class="card"><h3>Facial tissue</h3><p>Compare tissues per box and ply — lotion and ultra-soft variants differ.</p><a class="btn" href="#finder" data-cat-jump="facial">Browse facial tissue</a></article>
-<article class="card"><h3>Commercial / bulk</h3><p>Multifold, C-fold, hard roll, slimfold and case toilet paper, matched to dispensers.</p><a class="btn" href="#finder" data-cat-jump="commercial">Browse commercial</a></article>
-<article class="card demo"><h3>Vendor slot — DEMO</h3><p>Advertisers and vendors pay; the owner pays nothing. Slot pricing is <strong>DEMO / owner-to-set</strong> — see Vendors.</p><a class="btn" href="#vendors">Vendor information</a></article>
+<article class="card cat-card reveal"><img src="assets/cat-toilet.svg" width="640" height="360" loading="lazy" decoding="async" alt="Original illustration of toilet paper rolls"><h3>Toilet paper</h3><p>2-ply mainstream, 3-ply premium, bamboo eco lines. Judge by sheets and cost per 100.</p><a class="btn" href="#finder" data-cat-jump="toilet">Browse toilet paper</a></article>
+<article class="card cat-card reveal"><img src="assets/cat-towels.svg" width="640" height="360" loading="lazy" decoding="async" alt="Original illustration of a paper towel roll"><h3>Paper towels</h3><p>Choose-a-sheet kitchen rolls; double / mega / family roll labels decoded in the guides.</p><a class="btn" href="#finder" data-cat-jump="towels">Browse paper towels</a></article>
+<article class="card cat-card reveal"><img src="assets/cat-napkins.svg" width="640" height="360" loading="lazy" decoding="async" alt="Original illustration of folded napkins"><h3>Napkins</h3><p>Everyday value packs vs. cocktail and party segments where design, not sheets, drives price.</p><a class="btn" href="#finder" data-cat-jump="napkins">Browse napkins</a></article>
+<article class="card cat-card reveal"><img src="assets/cat-facial.svg" width="640" height="360" loading="lazy" decoding="async" alt="Original illustration of a facial tissue box"><h3>Facial tissue</h3><p>Compare tissues per box and ply — lotion and ultra-soft variants differ.</p><a class="btn" href="#finder" data-cat-jump="facial">Browse facial tissue</a></article>
+<article class="card cat-card reveal"><img src="assets/cat-commercial.svg" width="640" height="360" loading="lazy" decoding="async" alt="Original illustration of a commercial dispenser and case"><h3>Commercial / bulk</h3><p>Multifold, C-fold, hard roll, slimfold and case toilet paper, matched to dispensers.</p><a class="btn" href="#finder" data-cat-jump="commercial">Browse commercial</a></article>
+<article class="card demo reveal"><h3>Vendor slot — DEMO</h3><p>Advertisers and vendors pay; the owner pays nothing. Slot pricing is <strong>DEMO / owner-to-set</strong> — see Vendors.</p><a class="btn" href="#vendors">Vendor information</a></article>
 </div></section>
 
-<section id="finder" aria-labelledby="finder-h"><h2 id="finder-h">Product finder</h2>
-<p class="muted" id="count"></p>
+<section class="reveal" id="finder" aria-labelledby="finder-h"><h2 id="finder-h">Product finder</h2>
+<p class="muted" id="count" aria-live="polite"></p>
 <div class="filters" role="search">
 <label>Search <input id="q" type="search" placeholder="Brand, product, category…" autocomplete="off"></label>
 <label>Category <select id="f-cat"><option value="">All categories</option><option value="toilet">Toilet paper</option><option value="towels">Paper towels</option><option value="napkins">Napkins</option><option value="facial">Facial tissue</option><option value="commercial">Commercial / bulk</option></select></label>
@@ -80,20 +122,21 @@
 <label class="check"><input type="checkbox" id="f-septic"> Septic-safe* only</label>
 <label class="check"><input type="checkbox" id="f-comm"> Commercial only</label>
 </div>
+<p class="row"><button id="clear-filters" type="button">Clear filters</button><button id="share-view" type="button">Copy link to this view</button><span class="snap">Tip: press <kbd>/</kbd> to search, <kbd>Esc</kbd> to clear.</span></p>
 <p class="snap">*Septic-safe, FSC and PFAS-free flags come from the Dec 2026 research snapshot — verify claims on the actual pack before buying.</p>
-<div id="results" class="grid" aria-live="polite"></div>
+<div id="results" class="grid" aria-live="polite" aria-busy="true"><div class="skel" aria-hidden="true"><i></i><i></i><i></i></div><div class="skel" aria-hidden="true"><i></i><i></i><i></i></div><div class="skel" aria-hidden="true"><i></i><i></i><i></i></div></div>
 </section>
 
-<section aria-labelledby="compare-h"><h2 id="compare-h">Compare (up to 3)</h2><div id="compare" class="grid three"></div></section>
+<section class="reveal" id="compare-section" aria-labelledby="compare-h"><h2 id="compare-h">Compare (up to 3)</h2><p class="row"><button id="share-compare" type="button">Copy compare link</button><span class="snap">Best value in each row is highlighted.</span></p><div id="compare" class="grid three"></div></section>
 
-<section id="calculators" aria-labelledby="calc-h"><h2 id="calc-h">True-cost calculators</h2>
+<section class="reveal" id="calculators" aria-labelledby="calc-h"><h2 id="calc-h">True-cost calculators</h2>
 <div class="grid">
 <article class="card calc"><h3>Cost per sheet / roll-equivalent</h3>
 <label>Pack price ($) <input id="c-price" type="number" min="0" step="0.01" value="14.05"></label>
 <label>Rolls in pack <input id="c-rolls" type="number" min="1" step="1" value="18"></label>
 <label>Sheets per roll <input id="c-sheets" type="number" min="1" step="1" value="320"></label>
 <label>Roll label factor <select id="c-factor"><option value="1">Regular = 1</option><option value="2">Double = 2</option><option value="3">Triple = 3</option><option value="4" selected>Mega = 4</option><option value="5">Family Mega = 5 (label varies)</option></select></label>
-<ul class="out" id="c-out"></ul>
+<ul class="out" id="c-out"></ul><div class="bars" id="c-bars" aria-hidden="true"></div>
 <p class="snap">Mega / Family Mega equivalence is a label claim and varies by brand — the sheets-per-roll figure is the ground truth.</p></article>
 
 <article class="card calc"><h3>Household usage &amp; reorder</h3>
@@ -101,7 +144,7 @@
 <label>Rolls per person / week <input id="h-rpw" type="number" min="0" step="0.1" value="1"></label>
 <label>Price per roll ($) <input id="h-ppr" type="number" min="0" step="0.01" value="0.78"></label>
 <label>Rolls on hand <input id="h-onhand" type="number" min="0" step="1" value="24"></label>
-<ul class="out" id="h-out"></ul>
+<ul class="out" id="h-out"></ul><div class="bars" id="h-bars" aria-hidden="true"></div>
 <button id="save-reorder" type="button">Save reorder reminder on this device</button>
 <p class="muted" id="reorder-out"></p></article>
 
@@ -109,21 +152,21 @@
 <label>Cases <input id="m-cases" type="number" min="1" step="1" value="2"></label>
 <label>Sheets per case <input id="m-spc" type="number" min="1" step="1" value="4000"></label>
 <label>Price per case ($) <input id="m-ppc" type="number" min="0" step="0.01" value="42"></label>
-<ul class="out" id="m-out"></ul>
+<ul class="out" id="m-out"></ul><div class="bars" id="m-bars" aria-hidden="true"></div>
 <h4>Dispenser compatibility checklist</h4>
 <ul class="spec"><li>Fold type matches dispenser (multifold ≠ C-fold ≠ slimfold)</li><li>Sheet width / roll diameter and core size fit</li><li>Hard-roll footage vs. dispenser capacity</li><li>Keyed / locked dispenser for public restrooms</li><li>Case cube and storage space on site</li></ul></article>
 </div></section>
 
-<section id="quiz" aria-labelledby="quiz-h"><h2 id="quiz-h">4-question finder quiz</h2>
-<form id="quiz-form" class="card">
+<section class="reveal" id="quiz" aria-labelledby="quiz-h"><h2 id="quiz-h">4-question finder quiz</h2>
+<form id="quiz-form" class="card"><p class="muted" id="quiz-progress-label">Answer 4 questions — progress 0 of 4</p><div class="progress" role="progressbar" aria-label="Quiz progress" aria-valuemin="0" aria-valuemax="4" aria-valuenow="0" id="quiz-progress"><i id="quiz-progress-bar"></i></div>
 <label>1. Where will it be used? <select name="use"><option value="home">Home</option><option value="business">Business / office / restaurant</option></select></label>
 <label>2. What matters most? <select name="priority"><option value="price">Lowest cost per sheet</option><option value="soft">Softness</option><option value="eco">Sustainability</option><option value="bulk">Bulk / fewer refills</option></select></label>
 <label>3. Septic system? <select name="septic"><option value="no">No / city sewer</option><option value="yes">Yes</option><option value="unknown">Not sure</option></select></label>
 <label>4. Budget stance? <select name="budget"><option value="mid">Balanced</option><option value="low">Tight — value first</option><option value="high">Premium is fine</option></select></label>
 <p><button class="primary" type="submit">Recommend my profile</button></p>
-<p id="quiz-out" aria-live="polite"></p></form></section>
+<div id="quiz-out" aria-live="polite"></div></form></section>
 
-<section id="guides" aria-labelledby="guides-h"><h2 id="guides-h">Guides</h2>
+<section class="reveal" id="guides" aria-labelledby="guides-h"><h2 id="guides-h">Guides</h2>
 <details><summary>Ply vs. softness</summary><p>2-ply dominates toilet paper; 3-ply is the growing premium tier. More plies usually mean a softer, thicker sheet but fewer sheets per roll — always compare cost per 100 sheets, not per roll. TAD (through-air-dried) processing is the ultra-soft technology US buyers prefer.</p></details>
 <details><summary>Mega roll conversion</summary><p>Double ≈ 2 regular rolls, Triple ≈ 3, Mega ≈ 4, Family Mega ≈ 5 — but these are label equivalences and vary by brand. The calculator above uses your label factor for equivalents and sheets-per-roll for true cost.</p></details>
 <details><summary>Septic-safe labeling</summary><p>“Septic safe” means the sheet is designed to break down quickly in water. It is a manufacturer claim, not a single federal standard — check the pack, avoid flushing anything else, and confirm with your system maintainer for older tanks.</p></details>
@@ -132,25 +175,25 @@
 <details><summary>Bamboo vs. recycled vs. virgin fiber</summary><p>Bamboo grows fast and needs no replanting, but shipping and processing matter. Recycled fiber diverts waste paper, with softness limits. Virgin TAD fiber gives premium softness at higher resource cost. Compare certifications (FSC), ply, and cost per sheet together — no single label settles it.</p></details>
 </section>
 
-<section id="market" aria-labelledby="market-h"><h2 id="market-h">Market snapshot</h2>
+<section class="reveal" id="market" aria-labelledby="market-h"><h2 id="market-h">Market snapshot</h2>
 <p class="snap">Research snapshot supplied Dec 2026 — estimates, verify before relying on them. US tissue market ≈ $25.3B (2025 estimate); global CAGR ≈ 3.2–5.4% (2026–2031), paper towels fastest ≈ 6.73%.</p>
-<table><thead><tr><th>Company</th><th>Brands</th><th>US retail share (2025 est.)</th></tr></thead><tbody>
-<tr><td>Procter &amp; Gamble</td><td>Charmin, Bounty, Puffs</td><td>31%</td></tr>
-<tr><td>Kimberly-Clark</td><td>Kleenex, Scott, Cottonelle</td><td>15%</td></tr>
-<tr><td>Georgia-Pacific</td><td>Angel Soft, Quilted Northern, Brawny</td><td>12%</td></tr>
-<tr><td>Private label</td><td>Retailer store brands</td><td>36% of value</td></tr>
+<table aria-label="US tissue market share estimates, research snapshot Dec 2026"><thead><tr><th>Company</th><th>Brands</th><th>US retail share (2025 est.)</th></tr></thead><tbody>
+<tr><td data-l="Company">Procter &amp; Gamble</td><td data-l="Brands">Charmin, Bounty, Puffs</td><td data-l="Share">31%</td></tr>
+<tr><td data-l="Company">Kimberly-Clark</td><td data-l="Brands">Kleenex, Scott, Cottonelle</td><td data-l="Share">15%</td></tr>
+<tr><td data-l="Company">Georgia-Pacific</td><td data-l="Brands">Angel Soft, Quilted Northern, Brawny</td><td data-l="Share">12%</td></tr>
+<tr><td data-l="Company">Private label</td><td data-l="Brands">Retailer store brands</td><td data-l="Share">36% of value</td></tr>
 </tbody></table>
 <p>Trends in the snapshot: premiumization (multi-ply, ultra-soft), sustainability (bamboo, recycled, FSC), private-label quality closing the gap, and commercial away-from-home recovery with return-to-office and travel.</p>
 </section>
 
-<section id="list" aria-labelledby="list-h"><h2 id="list-h">Favorites &amp; shopping list</h2>
-<div class="grid"><article class="card"><h3>Favorites</h3><ul id="fav-list"></ul></article>
+<section class="reveal" id="list" aria-labelledby="list-h"><h2 id="list-h">Favorites &amp; shopping list</h2>
+<div class="grid"><article class="card"><h3>Favorites</h3><ul id="fav-list"></ul><p class="total" id="fav-total"></p></article>
 <article class="card"><h3>Shopping list</h3><ul id="shop-list"></ul>
-<button id="share-list" type="button">Copy / share list</button>
+<p class="total" id="shop-total"></p><p class="row"><button id="share-list" type="button">Copy / share list</button><button id="print-list" type="button">Print list</button></p>
 <p class="muted">Stored only in this browser (localStorage). Nothing is uploaded.</p></article></div>
 </section>
 
-<section id="install" aria-labelledby="install-h"><h2 id="install-h">Install the app — free</h2>
+<section class="reveal" id="install" aria-labelledby="install-h"><h2 id="install-h">Install the app — free</h2>
 <div class="grid three">
 <article class="card"><h3>Android</h3><ol><li>Open this site in Chrome.</li><li>Tap <strong>Install app</strong> above, or menu ⋮ → <em>Install app / Add to Home screen</em>.</li><li>Launch from your home screen; it works offline.</li></ol></article>
 <article class="card"><h3>iPhone / iPad</h3><ol><li>Open this site in <strong>Safari</strong>.</li><li>Tap <strong>Share</strong>.</li><li>Tap <strong>Add to Home Screen</strong>, then Add.</li></ol></article>
@@ -159,7 +202,7 @@
 <p class="muted">Native iOS/Android store builds are scaffolded (Capacitor) in the project; store listing costs are the owner's choice — the PWA above is free and full-featured.</p>
 </section>
 
-<section id="vendors" aria-labelledby="vendors-h"><h2 id="vendors-h">Vendors, advertisers &amp; acquiring these domains</h2>
+<section class="reveal" id="vendors" aria-labelledby="vendors-h"><h2 id="vendors-h">Vendors, advertisers &amp; acquiring these domains</h2>
 <div class="grid">
 <article class="card demo"><h3>Ad / vendor slots — DEMO pricing</h3>
 <ul class="spec"><li>Category sponsor slot — <strong>DEMO / owner-to-set</strong></li>
@@ -176,14 +219,14 @@
 <label>Generated inquiry <textarea id="inq-out" rows="7" readonly></textarea></label>
 </article></div></section>
 
-<section aria-labelledby="faq-h"><h2 id="faq-h">FAQ</h2>
+<section class="reveal" aria-labelledby="faq-h"><h2 id="faq-h">FAQ</h2>
 <details><summary>Is TissuePaper App affiliated with the brands listed?</summary><p>No. TissuePaper App is independent and not affiliated with, endorsed by, or sponsored by any brand, retailer, or manufacturer named on this site. Brand names are used only to identify products.</p></details>
 <details><summary>Are the prices shown live?</summary><p>No. Prices are a research snapshot supplied Dec 2026, shown as estimates. Verify price, pack size, and availability at the retailer before buying.</p></details>
 <details><summary>Does the app track me?</summary><p>No. Favorites, shopping lists, and reminders are stored only in your browser on your device. There is no account and no tracking.</p></details>
 <details><summary>How do I install the app?</summary><p>On Android, use the Install button or Chrome menu Add to Home screen. On iPhone or iPad, open in Safari, tap Share, then Add to Home Screen.</p></details>
 </section>
 
-<section aria-labelledby="net-h"><h2 id="net-h">Tissue paper network</h2>
+<section class="reveal" aria-labelledby="net-h"><h2 id="net-h">Tissue paper network</h2>
 <p class="row">
 <a class="btn" href="https://consumertissuepaper.com/">ConsumerTissuePaper.com</a>
 <a class="btn" href="https://tissuepaperproducts.com/">TissuePaperProducts.com</a>
@@ -203,6 +246,15 @@
 <p><strong>Privacy:</strong> local-only data (favorites, list, reminders, theme) in your browser. No accounts, no cookies for tracking, no analytics. Retailer links are plain Amazon search links with no affiliate tag.</p>
 <p>Owner: Cristian Vergara · tissuepaperapp.com · tissuepaper.app · Price on inquiry · Research snapshot supplied Dec 2026 — estimates, verify at retailer before buying. Last updated 2026-12-12.</p>
 </div></footer>
+<div id="toasts" aria-live="polite" aria-atomic="false"></div>
+<button id="to-top" type="button" aria-label="Back to top"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5l7 7M12 5L5 12M12 5v14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+<nav class="bottom-nav" aria-label="Quick">
+<a href="#finder" data-nav="finder"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M15.5 15.5L21 21" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>Finder</a>
+<a href="#compare-section" data-nav="compare-section"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4v16M16 4v16M4 8h8M12 16h8" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>Compare</a>
+<a href="#calculators" data-nav="calculators"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M8.5 8h7M8.5 13h.01M12 13h.01M15.5 13h.01M8.5 17h.01M12 17h.01M15.5 17h.01" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg>Calc</a>
+<a href="#list" data-nav="list"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13M3.5 6h.01M3.5 12h.01M3.5 18h.01" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>List</a>
+<a href="#install" data-nav="install"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v11M7 10l5 5 5-5M4 20h16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Install</a>
+</nav>
 <script src="app.js" defer></script>
 </body>
 </html>
