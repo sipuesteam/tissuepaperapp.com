@@ -36,7 +36,7 @@
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="manifest" href="manifest.webmanifest">
-<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="styles.css?v=3">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
 {"@type":"WebSite","name":"TissuePaper App","url":"https://tissuepaperapp.com/","inLanguage":"en-US","publisher":{"@type":"Person","name":"Cristian Vergara"}},
@@ -57,10 +57,10 @@
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header><div class="bar">
-<a class="logo" href="./"><img src="assets/icon.svg" width="36" height="36" alt="">TissuePaper App</a>
-<nav aria-label="Main">
-<a href="#finder">Finder</a><a href="#compare-section">Compare</a><a href="#calculators">Calculators</a><a href="#quiz">Quiz</a><a href="#guides">Guides</a><a href="#market">Market</a><a href="#list">My list</a><a href="#install" class="keep">Install</a><a href="#vendors">Vendors</a>
+<a class="logo" href="./"><img src="assets/icon.svg" width="34" height="34" alt=""><span>TissuePaper App</span></a>
 <button id="theme-toggle" type="button" aria-label="Toggle dark mode">Dark / light</button>
+<nav class="main-nav" aria-label="Main">
+<a href="#finder">Finder</a><a href="#compare-section">Compare</a><a href="#calculators">Calculators</a><a href="#quiz">Quiz</a><a href="#guides">Guides</a><a href="#market">Market</a><a href="#list">My list</a><a href="#install" class="keep">Install</a><a href="#vendors">Vendors</a>
 </nav></div></header>
 <main id="main">
 <section class="hero" aria-labelledby="hero-h">
@@ -69,12 +69,12 @@
 <h1 id="hero-h">Tissue paper, costed per sheet — not per marketing roll.</h1>
 <p>Toilet paper, paper towels, napkins, facial tissue and commercial cases — searchable, comparable, and costed <strong>per sheet</strong>, not per marketing roll. Works offline once installed. No account, no tracking.</p>
 <div class="stats" aria-label="At a glance">
-<div class="stat"><b>25</b><span>products in the finder</span></div>
-<div class="stat"><b>5</b><span>categories, home to commercial</span></div>
-<div class="stat"><b>3</b><span>products side-by-side in compare</span></div>
-<div class="stat"><b>$0</b><span>free install, works offline</span></div>
+<div class="stat"><b>25</b> <span>products in the finder</span></div>
+<div class="stat"><b>5</b> <span>categories, home to commercial</span></div>
+<div class="stat"><b>3</b> <span>products side-by-side in compare</span></div>
+<div class="stat"><b>$0</b> <span>free install, works offline</span></div>
 </div>
-<p class="row"><a class="btn primary" href="#finder">Find a product</a><a class="btn" href="#calculators">True-cost calculator</a><button id="install-btn" class="primary" type="button" hidden>Install app</button></p>
+<p class="row hero-cta"><a class="btn primary" href="#finder">Find a product</a><a class="btn" href="#calculators">True-cost calculator</a><button id="install-btn" class="primary" type="button" hidden>Install app</button></p>
 <p class="snap">All prices and sales figures: research snapshot supplied Dec 2026 — estimates, verify at retailer before buying. Retailer links are plain Amazon search links with no affiliate tag; we earn nothing from them.</p>
 </div>
 <svg class="hero-art" viewBox="0 0 560 440" role="img" aria-label="Original illustration of layered tissue rolls with a trailing sheet and sparkles" width="560" height="440">
@@ -97,7 +97,7 @@
 <g><circle cx="108" cy="330" r="46" fill="#fff" stroke="#0b6e63" stroke-width="6"/><circle cx="108" cy="330" r="18" fill="#0b6e63"/></g>
 <path class="spark" d="M486 128l7 20 20 7-20 7-7 20-7-20-20-7 20-7z" fill="#b23c08"/>
 <path class="spark s2" d="M96 84l5 15 15 5-15 5-5 15-5-15-15-5 15-5z" fill="#0b6e63"/>
-<path class="spark s3" d="M420 392l5 14 14 5-14 5-5 14-5-14-14-5 14-5z" fill="#8a5a00"/>
+<path class="spark s3" d="M420 378l5 14 14 5-14 5-5 14-5-14-14-5 14-5z" fill="#8a5a00"/>
 <path d="M60 404h440" stroke="#0b6e63" stroke-width="6" stroke-linecap="round" stroke-dasharray="2 16" opacity=".5"/>
 </svg>
 </section>
@@ -255,6 +255,6 @@
 <a href="#list" data-nav="list"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13M3.5 6h.01M3.5 12h.01M3.5 18h.01" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>List</a>
 <a href="#install" data-nav="install"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v11M7 10l5 5 5-5M4 20h16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>Install</a>
 </nav>
-<script src="app.js" defer></script>
+<script src="app.js?v=3" defer></script>
 </body>
 </html>

@@ -429,7 +429,7 @@ if('serviceWorker' in navigator)addEventListener('load',async()=>{
 if('IntersectionObserver' in window&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
   const io=new IntersectionObserver(es=>es.forEach(en=>{
     if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}}),
-    {threshold:.08,rootMargin:'0px 0px -6% 0px'});
+    {threshold:0,rootMargin:'0px 0px -4% 0px'} /* tall mobile sections: any visibility reveals */);
   $$('.reveal').forEach(el=>io.observe(el));
 }else $$('.reveal').forEach(el=>el.classList.add('in'));
 const navLinks=$$('.bottom-nav a');

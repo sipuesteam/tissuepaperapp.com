@@ -175,3 +175,76 @@ footer .wrap{max-width:var(--max);margin:auto}
   .card,details{box-shadow:none;break-inside:avoid}
   a{color:#000;text-decoration:none}
 }
+
+/* === Mobile layout fixes (owner screenshot 2026-12-12) ===
+   Root cause of screenshot: stale service-worker CSS served with new HTML.
+   Fixed in sw.js (network-first shell + ?v=3 assets); rules below also make
+   the layout itself compact and seam-free at phone widths. */
+html,body{overflow-x:clip;max-width:100%}
+body{background:var(--bg)} /* single flat ground: no vertical seam */
+img,svg,video{max-width:100%}
+.grid>* ,.filters>* ,.bar>*{min-width:0}
+header{width:100%}
+.bar{flex-wrap:nowrap}
+#theme-toggle{flex:0 0 auto;white-space:nowrap}
+.main-nav{flex-wrap:nowrap}
+.hero{background:linear-gradient(160deg,var(--surface),var(--surface2));width:100%}
+.stat{min-width:0}
+.stat b{display:block;line-height:1.15}
+.stat span{display:block;line-height:1.35;margin-top:.15rem}
+input,select,textarea{font-size:max(16px,1rem)} /* no iOS focus zoom */
+.qty button{min-height:44px;min-width:44px}
+.btn,button{max-width:100%;overflow-wrap:anywhere;text-align:center}
+@media(max-width:759px){
+  html{scroll-padding-top:112px}
+  body{padding-bottom:calc(68px + env(safe-area-inset-bottom))}
+  /* compact header: row1 logo+toggle, row2 single scrollable nav; <=~104px */
+  .bar{display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"logo toggle" "nav nav";
+    gap:.15rem .6rem;padding:.4rem .8rem .35rem;align-items:center}
+  .logo{grid-area:logo;min-height:44px;font-size:1rem;white-space:nowrap;overflow:hidden}
+  #theme-toggle{grid-area:toggle;min-height:44px;padding:.45rem .8rem;font-size:.9rem}
+  .main-nav{grid-area:nav;display:flex;flex-wrap:nowrap;overflow-x:auto;overflow-y:hidden;margin:0;
+    gap:.1rem;padding:.1rem 0 .2rem;scrollbar-width:none;-webkit-overflow-scrolling:touch;
+    mask-image:linear-gradient(90deg,#000 92%,transparent)}
+  .main-nav::-webkit-scrollbar{display:none}
+  .main-nav a{flex:0 0 auto;min-height:44px;padding:.5rem .65rem;white-space:nowrap}
+  nav a:not(.keep){display:inline-flex} /* supersedes old hide rule: scroll row instead */
+  main{padding:.7rem .8rem 2.2rem}
+  section{margin-top:2rem}
+  h1{font-size:clamp(1.85rem,8.4vw,2.3rem)}
+  h2{font-size:1.32rem}
+  .hero{padding:1.15rem 1rem 1rem;border-radius:20px;gap:1rem;margin-top:.4rem}
+  .hero-art{max-width:400px;margin:0 auto}
+  .stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:.55rem;margin:.9rem 0 .1rem}
+  .stat{padding:.6rem .7rem}
+  .stat b{font-size:1.45rem}
+  .hero-cta{display:grid;grid-template-columns:1fr 1fr;gap:.55rem;margin:.9rem 0 .4rem}
+  .hero-cta .btn,.hero-cta button{min-height:50px;width:100%;padding:.65rem .5rem}
+  .hero-cta #install-btn{grid-column:1/-1}
+  .card{padding:1rem}
+  .cat-card img,.product-art{width:100%;height:auto}
+  .filters{padding:1rem;gap:.65rem}
+  .row{gap:.45rem}
+  .row .btn,.row button{flex:1 1 auto}
+  .bar-row{grid-template-columns:6.4rem minmax(0,1fr) 4.4rem;gap:.45rem}
+  .spec,.out{padding-left:1.05rem;overflow-wrap:anywhere}
+  details{padding:.3rem .9rem}
+  summary{min-height:48px;padding:.35rem 0}
+  table{margin:0}
+  #market tr{margin:.55rem 0}
+  footer{padding:1.5rem .9rem calc(6.2rem + env(safe-area-inset-bottom))}
+  #toasts{bottom:calc(80px + env(safe-area-inset-bottom));width:min(94vw,430px)}
+  #to-top{bottom:calc(88px + env(safe-area-inset-bottom));right:.8rem}
+  .bottom-nav{display:grid;visibility:visible}
+}
+@media(min-width:760px){
+  .bar{display:flex}
+  .main-nav{order:2;margin-left:auto;overflow:visible}
+  #theme-toggle{order:3}
+  .logo{order:1}
+}
+@media(max-width:380px){
+  .hero-cta{grid-template-columns:1fr}
+  .logo span{font-size:.96rem}
+  #theme-toggle{padding:.45rem .65rem}
+}
