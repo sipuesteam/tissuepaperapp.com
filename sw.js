@@ -1,14 +1,15 @@
-/* TissuePaper App service worker — v3.
+/* TissuePaper App service worker — v4.
    Network-first for the app shell (HTML/CSS/JS/manifest) so a new deploy
    never renders new HTML with stale CSS (owner screenshot bug, 2026-12-12);
    cache-first for images/icons; offline fallback to cached shell.
    Bump VERSION + the ?v= asset query together on release. */
-const VERSION='v3';
+const VERSION='v4';
 const CACHE='tissuepaper-app-'+VERSION;
 const ASSETS=['./','index.html','styles.css?v=3','app.js?v=3','manifest.webmanifest','404.html',
   'assets/icon.svg','assets/favicon.svg','assets/og.svg',
   'assets/cat-toilet.svg','assets/cat-towels.svg','assets/cat-napkins.svg',
   'assets/cat-facial.svg','assets/cat-commercial.svg',
+  '/assets/chat-widget.js?v=1',
   'assets/icon-192.png','assets/icon-512.png','assets/maskable-512.png','assets/apple-touch-icon.png'];
 self.addEventListener('install',e=>{
   e.waitUntil(caches.open(CACHE).then(c=>c.addAll(ASSETS)).then(()=>self.skipWaiting()));
