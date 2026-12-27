@@ -3,7 +3,7 @@
    never renders new HTML with stale CSS (owner screenshot bug, 2026-12-12);
    cache-first for images/icons; offline fallback to cached shell.
    Bump VERSION + the ?v= asset query together on release. */
-const VERSION='v4';
+const VERSION='v5';
 const CACHE='tissuepaper-app-'+VERSION;
 const ASSETS=['./','index.html','styles.css?v=3','app.js?v=3','manifest.webmanifest','404.html',
   'assets/icon.svg','assets/favicon.svg','assets/og.svg',
@@ -29,6 +29,7 @@ self.addEventListener('fetch',e=>{
   if(e.request.method!=='GET')return;
   const url=new URL(e.request.url);
   if(url.origin!==self.location.origin)return; /* never cache third parties */
+  if(url.pathname.startsWith('/buyer-presentation'))return; /* static buyer resource: always network, never SW fallback */
   e.respondWith(caches.open(CACHE).then(async cache=>{
     if(isShell(url,e.request)){
       /* network-first: fresh HTML+CSS+JS together; cache only as offline fallback */
